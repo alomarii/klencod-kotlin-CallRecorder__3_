@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sources">
+        <item>تلقائي (موصى به)</item>
+        <item>المكالمة مباشرة (VOICE_CALL)</item>
+        <item>الاتصال الصوتي (VOICE_COMMUNICATION)</item>
+        <item>التعرف على الصوت (VOICE_RECOGNITION)</item>
+        <item>الميكروفون (MIC)</item>
+    </string-array>
+    <string name="acc_desc">تسمح هذه الخدمة للتطبيق بالتقاط الصوت أثناء المكالمات في أندرويد 10 وما فوق. لا تقرأ أي محتوى من شاشتك.</string>
+</resources>
